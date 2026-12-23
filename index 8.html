@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HSK 1: тренажёр слов</title>
+<meta name="claude:search" content="Тренажёр китайских слов HSK 1 на русском: уроки 1–15, карточки с пиньинем и переводом, тест с выбором ответа, список слов и озвучка. Иероглифы показаны в клетке прописей.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#dfeeda;--card:#fbfef9;--ink:#17301f;--mute:#4d6553;--red:#c4372b;--line:#b7d1b1;--ok:#1f7a55;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#142a1d;--card:#1d3828;--ink:#e8f2e6;--mute:#a3bba8;--red:#ff7a6b;--line:#365642;--ok:#5fd0a0;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#142a1d;--card:#1d3828;--ink:#e8f2e6;--mute:#a3bba8;--red:#ff7a6b;--line:#365642;--ok:#5fd0a0;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:30rem;margin:auto;padding:1rem}
+h1{font-size:1.25rem;margin:0 0 .75rem}
+button,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:.5rem;padding:.65rem .8rem;cursor:pointer}
+button:focus-visible,select:focus-visible{outline:3px solid var(--red)}
+select{width:100%}
+.row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}.row>*{flex:1}
+[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid{width:min(100%,17rem);aspect-ratio:1;margin:1rem auto;background:var(--card);border:2px solid var(--red);position:relative;display:grid;place-items:center}
+.grid svg{position:absolute;inset:0;width:100%;height:100%;stroke:var(--red);opacity:.3}
+.han{position:relative;font-family:"Noto Serif SC","Songti SC",serif;white-space:nowrap}
+.info{text-align:center;min-height:4.5rem}.info b{display:block;font-size:1.4rem}
+.opts{display:grid;gap:.5rem}
+.opts .y{border-color:var(--ok);color:var(--ok);font-weight:700}.opts .n{border-color:var(--red);color:var(--red)}
+ul{list-style:none;padding:0}li{display:flex;gap:.8rem;align-items:center;border-bottom:1px solid var(--line);padding:.5rem 0}
+li .han{font-size:1.5rem;min-width:5rem}li span:nth-child(2){flex:1}
+.mute{color:var(--mute);font-size:.9rem;text-align:center}
+#scene{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+main{margin-top:30vh;background:color-mix(in srgb,var(--bg) 90%,transparent);border-radius:1rem 1rem 0 0;min-height:70vh}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #scene{filter:brightness(.55)}}
+:root[data-theme=dark] #scene{filter:brightness(.55)}
+</style></head><body>
+<svg id="scene" viewBox="0 0 400 800" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+<rect width="400" height="800" fill="#cfeaf2"/>
+<path d="M0 90L70 40L150 100V330H0ZM250 100L330 30L400 85V330H250Z" fill="#5f8f6a"/>
+<path d="M150 90H250L270 275H130Z" fill="#8fd0e8"/>
+<path d="M165 92L150 270M190 92L185 270M215 92L222 270M237 92L252 270" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-dasharray="60 14"/>
+<ellipse cx="200" cy="290" rx="170" ry="42" fill="#6fbcd8"/>
+<g fill="#fff"><circle cx="150" cy="272" r="17"/><circle cx="180" cy="280" r="21"/><circle cx="218" cy="278" r="23"/><circle cx="250" cy="271" r="16"/></g>
+<rect y="305" width="400" height="495" fill="#a9d29b"/>
+<g stroke="#3f8a3a" stroke-width="11" stroke-dasharray="52 4"><path d="M18 330L28 0M48 330L42 40M356 330L350 30M384 330L376 0"/></g>
+<g fill="#4ea044"><path id="leaf" d="M28 70q30-22 58-6q-28 20-58 6"/><use href="#leaf" y="90" x="12"/><path d="M350 90q-32-22-60-4q30 20 60 4M380 180q-32-22-60-4q30 20 60 4"/></g>
+<g id="panda" transform="translate(92 262)"><ellipse cy="38" rx="31" ry="27" fill="#fff"/><g fill="#222"><ellipse cx="-27" cy="34" rx="10" ry="19"/><ellipse cx="27" cy="34" rx="10" ry="19"/><ellipse cx="-16" cy="62" rx="14" ry="9"/><ellipse cx="16" cy="62" rx="14" ry="9"/><circle cx="-19" cy="-18" r="10"/><circle cx="19" cy="-18" r="10"/></g><circle r="27" fill="#fff"/><g fill="#222"><ellipse cx="-10" cy="-3" rx="7" ry="9"/><ellipse cx="10" cy="-3" rx="7" ry="9"/><ellipse cy="10" rx="5" ry="3"/></g><circle cx="-9" cy="-4" r="2.5" fill="#fff"/><circle cx="9" cy="-4" r="2.5" fill="#fff"/></g>
+<use href="#panda" x="216" y="12"/>
+</svg><main>
+<h1>HSK 1: тренажёр слов</h1>
+<select id="les" aria-label="Урок"></select>
+<div class="row" id="tabs"><button data-m="card">Карточки</button><button data-m="test">Тест</button><button data-m="list">Список</button><button data-m="write">Письмо</button><button data-m="stroke">Черты</button><button data-m="talk">Диалоги</button></div>
+<div id="view"></div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.7.2/dist/hanzi-writer.min.js"></script>
+<script>
+let ch="";
+const D=[
+"你好 nǐ hǎo привет;大家 dàjiā все;好 hǎo хороший;学生 xuésheng ученик;们 men суффикс мн. числа;老师 lǎoshī учитель;您 nín Вы;你们 nǐmen вы;谢谢 xièxie спасибо;不客气 bú_kèqi не за что;同学 tóngxué одноклассник;再见 zàijiàn до свидания",
+"请问 qǐngwèn скажите, пожалуйста;你 nǐ ты;叫 jiào зваться;什么 shénme что;名字 míngzi имя;我 wǒ я;不 bù не;是 shì быть;对不起 duìbuqǐ извините;没关系 méi_guānxi ничего страшного;没事 méishì всё в порядке;很 hěn очень;高兴 gāoxìng радостный;认识 rènshi знакомиться;也 yě тоже",
+"人 rén человек;的 de частица принадлежности;中国 Zhōngguó Китай;法国 Fǎguó Франция;中文 Zhōngwén китайский язык;这 zhè это;谁 shéi кто;女朋友 nǚpéngyou девушка (подруга);哪 nǎ какой;国 guó страна;她 tā она;泰国 Tàiguó Таиланд;喂 wèi алло;姐姐 jiějie старшая сестра;工作 gōngzuò работа, работать;还 hái ещё;忙 máng занятой;吗 ma вопросительная частица;对 duì верно;太 tài слишком;我们 wǒmen мы;想 xiǎng скучать, хотеть",
+"有 yǒu иметь;多少 duōshao сколько;个 gè счётное слово;哥哥 gēge старший брат;呢 ne а…?;没有 méiyǒu не иметь;家 jiā семья, дом;几 jǐ сколько (немного);口 kǒu счётное для членов семьи;爸爸 bàba папа;妈妈 māma мама;妹妹 mèimei младшая сестра;和 hé и;儿子 érzi сын;孩子 háizi ребёнок;女儿 nǚ'ér дочь;岁 suì лет;他 tā он;今年 jīnnián в этом году;多 duō насколько;大 dà большой, взрослый",
+"今天 jīntiān сегодня;号 hào число (даты);月 yuè месяц;日 rì день;星期 xīngqī неделя;星期天 xīngqītiān воскресенье;休息 xiūxi отдыхать;会 huì уметь;做饭 zuòfàn готовить еду;做 zuò делать;面条儿 miàntiáor лапша;饺子 jiǎozi пельмени;一些 yìxiē немного;菜 cài блюдо, овощи;下班 xiàbān закончить работу;新 xīn новый;电脑 diànnǎo компьютер;真 zhēn действительно;好看 hǎokàn красивый;喜欢 xǐhuan нравиться;它 tā оно",
+"手机 shǒujī мобильник;电话 diànhuà телефон;明天 míngtiān завтра;去 qù идти;哪儿 nǎr где, куда;超市 chāoshì супермаркет;买 mǎi покупать;东西 dōngxi вещь;些 xiē несколько;牛奶 niúnǎi молоко;吃 chī есть;晚饭 wǎnfàn ужин;那边 nàbiān там;包子 bāozi паровой пирожок;非常 fēicháng очень;好吃 hǎochī вкусный;米饭 mǐfàn варёный рис;怎么 zěnme как;坐 zuò сидеть, ехать на;出租车 chūzūchē такси",
+"现在 xiànzài сейчас;点 diǎn час;早上 zǎoshang утро;上午 shàngwǔ до полудня;分 fēn минута;课 kè урок;下午 xiàwǔ после полудня;见 jiàn встретиться;吧 ba давай;电影院 diànyǐngyuàn кинотеатр;看 kàn смотреть;电影 diànyǐng фильм;事 shì дело;上课 shàngkè быть на уроке;半 bàn половина;下课 xiàkè закончить урок;在 zài находиться;里 lǐ внутри;晚上 wǎnshang вечер;医院 yīyuàn больница;上班 shàngbān идти на работу;店 diàn магазин;分钟 fēnzhōng минута (длительность);后 hòu после",
+"房间 fángjiān комната;外 wài снаружи;只 zhī счётное для животных;小 xiǎo маленький;猫 māo кошка;没 méi не (в прошлом);看见 kànjiàn увидеть;桌子 zhuōzi стол;下 xià под, вниз;漂亮 piàoliang красивый;学校 xuéxiào школа;书店 shūdiàn книжный магазин;前 qián перед;能 néng мочь;到 dào прибыть;午饭 wǔfàn обед;饭 fàn еда;病人 bìngrén пациент;医生 yīshēng врач",
+"前边 qiánbian впереди;边 biān сторона;那个 nàge вон тот;外边 wàibian снаружи;椅子 yǐzi стул;上 shàng верх, на;本 běn счётное для книг;书 shū книга;那 nà тот;第 dì показатель порядка;学习 xuéxí учиться;白天 báitiān днём;读书 dúshū читать;朋友 péngyou друг;唱 chàng петь;歌 gē песня;好听 hǎotīng приятный на слух;电视 diànshì телевизор;狗 gǒu собака;玩 wán играть",
+"杯子 bēizi чашка;售货员 shòuhuòyuán продавец;这边 zhèbiān здесь;钱 qián деньги;这些 zhèxiē эти;块 kuài юань (разг.);那些 nàxiē те;这儿 zhèr здесь;水果 shuǐguǒ фрукты;少 shǎo мало;斤 jīn полкило;苹果 píngguǒ яблоко;便宜 piányi дешёвый;商店 shāngdiàn магазин;衣服 yīfu одежда;件 jiàn счётное для одежды;元 yuán юань;怎么样 zěnmeyàng ну как?;贵 guì дорогой;穿 chuān носить;女 nǚ женский;男 nán мужской;那儿 nàr там",
+"时候 shíhou время, момент;饭店 fàndiàn ресторан;知道 zhīdào знать;正在 zhèngzài сейчас (делает);找 zhǎo искать;开车 kāichē водить машину;车 chē машина;读 dú учиться, читать;大学 dàxué университет;大学生 dàxuéshēng студент;学 xué изучать;医 yī медицина;弟弟 dìdi младший брат;起床 qǐchuáng вставать с постели;睡觉 shuìjiào спать;睡 shuì спать;那里 nàli там;哪里 nǎli где;昨天 zuótiān вчера;问 wèn спрашивать;说 shuō говорить;要 yào хотеть;小朋友 xiǎopéngyou ребёнок",
+"天气 tiānqì погода;这里 zhèli здесь;天 tiān погода, день;下雨 xiàyǔ идёт дождь;了 le частица изменения;雨 yǔ дождь;有点儿 yǒudiǎnr немного;觉得 juéde чувствовать, считать;冷 lěng холодный;雪 xuě снег;来 lái приходить;公司 gōngsī компания;生病 shēngbìng заболеть;看病 kànbìng идти к врачу;病 bìng болеть;一点儿 yìdiǎnr чуть-чуть;药 yào лекарство;回 huí возвращаться;再 zài потом, снова;喝 hē пить;热 rè горячий;水 shuǐ вода",
+"可以 kěyǐ можно;问题 wèntí вопрос;卖 mài продавать;打电话 dǎ_diànhuà звонить;一下 yíxià разок;服务员 fúwùyuán официант;女士 nǚshì госпожа;请 qǐng пожалуйста, просить;给 gěi давать;杯 bēi чашка (счётное);早饭 zǎofàn завтрак;这个 zhège этот;面包 miànbāo хлеб;鸡蛋 jīdàn яйцо;先生 xiānsheng господин;一半 yíbàn половина;茶 chá чай",
+"火车 huǒchē поезд;中午 zhōngwǔ полдень;开 kāi отправляться;有些 yǒuxiē некоторые;有的 yǒude некоторые;写 xiě писать;都 dōu все;听见 tīngjiàn услышать;不要 búyào не надо;说话 shuōhuà разговаривать;听 tīng слушать;哪些 nǎxiē какие;字 zì иероглиф;汉语 Hànyǔ китайский язык;汉字 Hànzì иероглифы;明年 míngnián в следующем году;中学 zhōngxué средняя школа;小学 xiǎoxué начальная школа;中学生 zhōngxuéshēng школьник средней школы;小学生 xiǎoxuéshēng ученик начальной школы;上学 shàngxué ходить в школу;他们 tāmen они;她们 tāmen они (женщины);它们 tāmen они (неодуш.);晚 wǎn поздний",
+"爱 ài любить;哪个 nǎge который;去年 qùnián в прошлом году;男朋友 nánpéngyou парень (друг);年 nián год;好玩儿 hǎowánr интересный;西安 Xī'ān Сиань;北京 Běijīng Пекин;飞机 fēijī самолёт;小时 xiǎoshí час (длительность);家人 jiārén члены семьи;时间 shíjiān время;机场 jīchǎng аэропорт;接 jiē встречать;住 zhù жить;早 zǎo ранний;大兴机场 Dàxīng_Jīchǎng аэропорт Дасин"
+].map(s=>s.split(";").map(x=>{const[h,p,...r]=x.split(" ");return{h,p:p.replace(/_/g," "),r:r.join(" ")}}));
+const E={7:[
+["A: 你在哪儿？","Nǐ zài nǎr?","Ты где?"],
+["B: 我在房间里。","Wǒ zài fángjiān li.","Я в комнате."],
+["A: 小猫呢？","Xiǎo māo ne?","А котёнок?"],
+["B: 它在桌子下。","Tā zài zhuōzi xià.","Он под столом."],
+["A: 你妈妈在哪儿工作？","Nǐ māma zài nǎr gōngzuò?","Где работает твоя мама?"],
+["B: 她在学校工作。","Tā zài xuéxiào gōngzuò.","Она работает в школе."],
+["A: 下午两点你能到书店吗？","Xiàwǔ liǎng diǎn nǐ néng dào shūdiàn ma?","Сможешь быть в книжном в два часа дня?"],
+["B: 能，书店见！","Néng, shūdiàn jiàn!","Смогу, увидимся в книжном!"]],
+8:[
+["A: 椅子上那本书是谁的？","Yǐzi shang nà běn shū shì shéi de?","Чья это книга на стуле?"],
+["B: 是我朋友的。","Shì wǒ péngyou de.","Моего друга."],
+["A: 明天你做什么？","Míngtiān nǐ zuò shénme?","Что ты будешь делать завтра?"],
+["B: 我白天在家读书，晚上和朋友看电影。","Wǒ báitiān zài jiā dúshū, wǎnshang hé péngyou kàn diànyǐng.","Днём читаю дома, вечером смотрю фильм с другом."],
+["A: 学校前边有书店吗？","Xuéxiào qiánbian yǒu shūdiàn ma?","Перед школой есть книжный?"],
+["B: 有，书店外边有一只小狗。","Yǒu, shūdiàn wàibian yǒu yì zhī xiǎo gǒu.","Есть, а около него щенок."]]};
+const Q=[
+"你好！|Ответьте на приветствие|你好;谢谢！|Ответьте «не за что»|不客气",
+"你叫什么名字？|Вас зовут Ли Вэнь (李文)|我叫李文;对不起！|Ответьте «ничего страшного»|没关系/没事",
+"你是中国人吗？|Нет, я не китаец|我不是中国人/不是;你工作忙吗？|Да, я очень занят|我很忙/很忙",
+"你家有几口人？|В моей семье четыре человека|我家有四口人;你有哥哥吗？|Нет, у меня нет старшего брата|我没有哥哥/没有",
+"今天星期几？|Сегодня воскресенье|今天星期天/今天星期日/星期天/星期日;你会做饭吗？|Да, я умею готовить|我会做饭/会",
+"你想买什么？|Я хочу купить молоко|我想买牛奶;我们怎么去？|Поедем на такси|我们坐出租车去/坐出租车去",
+"现在几点？|Сейчас половина третьего|现在两点半/两点半;你几点下班？|Я заканчиваю в шесть вечера|我晚上六点下班",
+"猫在哪儿？|Кошка под столом|猫在桌子下;你爸爸在哪儿工作？|Мой папа работает в больнице|我爸爸在医院工作/他在医院工作",
+"明天你做什么？|Завтра я читаю дома|我明天在家读书/明天我在家读书;椅子上有什么？|На стуле одна книга|椅子上有一本书",
+"苹果多少钱一斤？|Три юаня за полкило|三块钱一斤/三块一斤/苹果三块钱一斤;这件衣服怎么样？|Очень красивая и недорогая|很好看，也不贵",
+"你在做什么呢？|Я сейчас учусь|我在学习呢/我在学习/我正在学习;你去不去超市？|Нет, я не пойду|我不去/不去",
+"今天天气怎么样？|Сегодня очень холодно|今天很冷;你想喝什么？|Я хочу выпить горячей воды|我想喝热水",
+"您要什么？|Дайте мне, пожалуйста, чашку чая|请给我一杯茶;我可以坐这儿吗？|Да, можно|可以",
+"你昨天做什么了？|Я посмотрел один фильм|我看了一个电影/我昨天看了一个电影;你会写汉字吗？|Да, умею писать иероглифы|我会写汉字/会",
+"你想去哪儿？|Я хочу поехать в Пекин|我想去北京;你爱吃什么？|Я люблю китайскую еду|我爱吃中国菜"];
+const norm=s=>s.replace(/[\s，。？！、,.?!]/g,"");
+const X={};
+`房间|我的房间很小。|Wǒ de fángjiān hěn xiǎo.|Моя комната маленькая.|My room is small.
+外|房间外有人。|Fángjiān wài yǒu rén.|За дверью комнаты кто-то есть.|Someone is outside the room.
+只|我有一只猫。|Wǒ yǒu yì zhī māo.|У меня есть одна кошка.|I have a cat.
+小|这个房间很小。|Zhège fángjiān hěn xiǎo.|Эта комната маленькая.|This room is small.
+猫|我喜欢猫。|Wǒ xǐhuan māo.|Мне нравятся кошки.|I like cats.
+没|我今天没去学校。|Wǒ jīntiān méi qù xuéxiào.|Сегодня я не ходил в школу.|I didn't go to school today.
+看见|你看见我的手机了吗？|Nǐ kànjiàn wǒ de shǒujī le ma?|Ты видел мой телефон?|Have you seen my phone?
+桌子|手机在桌子上。|Shǒujī zài zhuōzi shang.|Телефон на столе.|The phone is on the table.
+下|猫在椅子下。|Māo zài yǐzi xià.|Кошка под стулом.|The cat is under the chair.
+漂亮|你的女儿很漂亮。|Nǐ de nǚ'ér hěn piàoliang.|Твоя дочь очень красивая.|Your daughter is very pretty.
+学校|我们学校很大。|Wǒmen xuéxiào hěn dà.|Наша школа большая.|Our school is big.
+书店|我想去书店。|Wǒ xiǎng qù shūdiàn.|Я хочу пойти в книжный.|I want to go to the bookstore.
+前|我在医院前等你。|Wǒ zài yīyuàn qián děng nǐ.|Я жду тебя перед больницей.|I'll wait for you in front of the hospital.
+能|你明天能来吗？|Nǐ míngtiān néng lái ma?|Ты сможешь прийти завтра?|Can you come tomorrow?
+到|我八点到学校。|Wǒ bā diǎn dào xuéxiào.|Я прихожу в школу в восемь.|I get to school at eight.
+午饭|你吃午饭了吗？|Nǐ chī wǔfàn le ma?|Ты пообедал?|Have you had lunch?
+饭|妈妈在做饭。|Māma zài zuòfàn.|Мама готовит еду.|Mom is cooking.
+病人|今天病人很多。|Jīntiān bìngrén hěn duō.|Сегодня много пациентов.|There are many patients today.
+医生|我爸爸是医生。|Wǒ bàba shì yīshēng.|Мой папа врач.|My dad is a doctor.
+前边|前边有一个超市。|Qiánbian yǒu yí ge chāoshì.|Впереди есть супермаркет.|There is a supermarket ahead.
+边|书店在这边。|Shūdiàn zài zhèbiān.|Книжный на этой стороне.|The bookstore is over here.
+那个|那个人是谁？|Nàge rén shì shéi?|Кто тот человек?|Who is that person?
+外边|外边很冷。|Wàibian hěn lěng.|На улице холодно.|It's cold outside.
+椅子|这把椅子很新。|Zhè bǎ yǐzi hěn xīn.|Этот стул новый.|This chair is new.
+上|桌子上有一本书。|Zhuōzi shang yǒu yì běn shū.|На столе лежит книга.|There is a book on the table.
+本|我买了两本书。|Wǒ mǎile liǎng běn shū.|Я купил две книги.|I bought two books.
+书|这是谁的书？|Zhè shì shéi de shū?|Чья это книга?|Whose book is this?
+那|那是我的学校。|Nà shì wǒ de xuéxiào.|Вон там моя школа.|That is my school.
+第|今天是第一课。|Jīntiān shì dì-yī kè.|Сегодня первый урок.|Today is the first lesson.
+学习|我学习中文。|Wǒ xuéxí Zhōngwén.|Я учу китайский.|I study Chinese.
+白天|我白天工作。|Wǒ báitiān gōngzuò.|Днём я работаю.|I work during the day.
+读书|他喜欢读书。|Tā xǐhuan dúshū.|Он любит читать.|He likes reading.
+朋友|她是我的好朋友。|Tā shì wǒ de hǎo péngyou.|Она моя хорошая подруга.|She is my good friend.
+唱|你会唱中文歌吗？|Nǐ huì chàng Zhōngwén gē ma?|Ты умеешь петь китайские песни?|Can you sing Chinese songs?
+歌|这个歌很好听。|Zhège gē hěn hǎotīng.|Эта песня очень приятная.|This song sounds lovely.
+好听|你的名字很好听。|Nǐ de míngzi hěn hǎotīng.|У тебя красиво звучащее имя.|Your name sounds nice.
+电视|晚上我看电视。|Wǎnshang wǒ kàn diànshì.|Вечером я смотрю телевизор.|I watch TV in the evening.
+狗|我家有一只狗。|Wǒ jiā yǒu yì zhī gǒu.|У нас дома есть собака.|We have a dog at home.
+玩|孩子们在外边玩。|Háizimen zài wàibian wán.|Дети играют на улице.|The children are playing outside.
+杯子|这个杯子是我的。|Zhège bēizi shì wǒ de.|Эта чашка моя.|This cup is mine.
+售货员|她是售货员。|Tā shì shòuhuòyuán.|Она продавец.|She is a shop assistant.
+这边|请来这边。|Qǐng lái zhèbiān.|Пройдите сюда, пожалуйста.|Please come this way.
+钱|我没有钱。|Wǒ méiyǒu qián.|У меня нет денег.|I have no money.
+这些|这些书很好看。|Zhèxiē shū hěn hǎokàn.|Эти книги интересные.|These books are good.
+块|这个十块钱。|Zhège shí kuài qián.|Это стоит десять юаней.|This is ten yuan.
+那些|那些人是学生。|Nàxiē rén shì xuésheng.|Те люди студенты.|Those people are students.
+这儿|我们在这儿吃吧。|Wǒmen zài zhèr chī ba.|Давайте поедим здесь.|Let's eat here.
+水果|我喜欢吃水果。|Wǒ xǐhuan chī shuǐguǒ.|Я люблю есть фрукты.|I like eating fruit.
+少|今天人很少。|Jīntiān rén hěn shǎo.|Сегодня мало людей.|There are few people today.
+斤|我要一斤。|Wǒ yào yì jīn.|Мне полкило.|I'd like one jin.
+苹果|苹果很好吃。|Píngguǒ hěn hǎochī.|Яблоки вкусные.|The apples are tasty.
+便宜|这个很便宜。|Zhège hěn piányi.|Это очень дёшево.|This is very cheap.
+商店|商店几点开门？|Shāngdiàn jǐ diǎn kāimén?|Во сколько открывается магазин?|What time does the shop open?
+衣服|我想买衣服。|Wǒ xiǎng mǎi yīfu.|Я хочу купить одежду.|I want to buy clothes.
+件|这件衣服很新。|Zhè jiàn yīfu hěn xīn.|Эта вещь новая.|This piece of clothing is new.
+元|一共二十元。|Yígòng èrshí yuán.|Всего двадцать юаней.|Twenty yuan in total.
+怎么样|这个菜怎么样？|Zhège cài zěnmeyàng?|Как тебе это блюдо?|How is this dish?
+贵|那个手机太贵了。|Nàge shǒujī tài guì le.|Тот телефон слишком дорогой.|That phone is too expensive.
+穿|你今天穿什么？|Nǐ jīntiān chuān shénme?|Что ты сегодня наденешь?|What are you wearing today?
+女|我们老师是女的。|Wǒmen lǎoshī shì nǚ de.|Наш учитель женщина.|Our teacher is a woman.
+男|那个男学生很高。|Nàge nán xuésheng hěn gāo.|Тот студент высокий.|That male student is tall.
+那儿|书在那儿。|Shū zài nàr.|Книга вон там.|The book is over there.`.split("\n").forEach(s=>{const[h,...r]=s.split("|");X[h]=r});
+`时候|你什么时候来？|Nǐ shénme shíhou lái?|Когда ты придёшь?|When will you come?
+饭店|这家饭店很好。|Zhè jiā fàndiàn hěn hǎo.|Этот ресторан хороший.|This restaurant is good.
+知道|我不知道。|Wǒ bù zhīdào.|Я не знаю.|I don't know.
+正在|我正在吃饭。|Wǒ zhèngzài chīfàn.|Я сейчас ем.|I'm eating now.
+找|你找谁？|Nǐ zhǎo shéi?|Кого вы ищете?|Who are you looking for?
+开车|爸爸会开车。|Bàba huì kāichē.|Папа умеет водить.|Dad can drive.
+车|这是我的车。|Zhè shì wǒ de chē.|Это моя машина.|This is my car.
+读|他读小学。|Tā dú xiǎoxué.|Он учится в начальной школе.|He is in primary school.
+大学|我们大学很大。|Wǒmen dàxué hěn dà.|Наш университет большой.|Our university is big.
+大学生|我是大学生。|Wǒ shì dàxuéshēng.|Я студент.|I'm a university student.
+学|我想学汉语。|Wǒ xiǎng xué Hànyǔ.|Я хочу учить китайский.|I want to learn Chinese.
+医|她学医。|Tā xué yī.|Она изучает медицину.|She studies medicine.
+弟弟|我弟弟五岁。|Wǒ dìdi wǔ suì.|Моему брату пять лет.|My brother is five.
+起床|我七点起床。|Wǒ qī diǎn qǐchuáng.|Я встаю в семь.|I get up at seven.
+睡觉|孩子在睡觉。|Háizi zài shuìjiào.|Ребёнок спит.|The child is sleeping.
+睡|你睡得好吗？|Nǐ shuì de hǎo ma?|Ты хорошо спал?|Did you sleep well?
+那里|我家在那里。|Wǒ jiā zài nàli.|Мой дом там.|My home is there.
+哪里|你去哪里？|Nǐ qù nǎli?|Куда ты идёшь?|Where are you going?
+昨天|昨天很冷。|Zuótiān hěn lěng.|Вчера было холодно.|It was cold yesterday.
+问|我想问老师。|Wǒ xiǎng wèn lǎoshī.|Я хочу спросить учителя.|I want to ask the teacher.
+说|他会说中文。|Tā huì shuō Zhōngwén.|Он говорит по-китайски.|He can speak Chinese.
+要|我要去超市。|Wǒ yào qù chāoshì.|Я собираюсь в супермаркет.|I'm going to the supermarket.
+小朋友|小朋友，你几岁？|Xiǎopéngyou, nǐ jǐ suì?|Малыш, сколько тебе лет?|Kid, how old are you?
+天气|今天天气很好。|Jīntiān tiānqì hěn hǎo.|Сегодня хорошая погода.|The weather is nice today.
+这里|这里很漂亮。|Zhèli hěn piàoliang.|Здесь красиво.|It's beautiful here.
+天|我休息一天。|Wǒ xiūxi yì tiān.|Я отдыхаю один день.|I'm resting for a day.
+下雨|外边下雨了。|Wàibian xiàyǔ le.|На улице пошёл дождь.|It has started raining.
+了|我吃饭了。|Wǒ chīfàn le.|Я поел.|I have eaten.
+雨|今天雨很大。|Jīntiān yǔ hěn dà.|Сегодня сильный дождь.|It's raining hard today.
+有点儿|我有点儿忙。|Wǒ yǒudiǎnr máng.|Я немного занят.|I'm a bit busy.
+觉得|我觉得很好。|Wǒ juéde hěn hǎo.|По-моему, хорошо.|I think it's good.
+冷|你冷不冷？|Nǐ lěng bu lěng?|Тебе холодно?|Are you cold?
+雪|我喜欢雪。|Wǒ xǐhuan xuě.|Я люблю снег.|I like snow.
+来|请来我家。|Qǐng lái wǒ jiā.|Приходите ко мне домой.|Please come to my home.
+公司|我在公司工作。|Wǒ zài gōngsī gōngzuò.|Я работаю в компании.|I work at a company.
+生病|他生病了。|Tā shēngbìng le.|Он заболел.|He got sick.
+看病|我去医院看病。|Wǒ qù yīyuàn kànbìng.|Я иду в больницу к врачу.|I'm going to see a doctor.
+病|妈妈病了。|Māma bìng le.|Мама заболела.|Mom is sick.
+一点儿|我会说一点儿汉语。|Wǒ huì shuō yìdiǎnr Hànyǔ.|Я немного говорю по-китайски.|I speak a little Chinese.
+药|你吃药了吗？|Nǐ chī yào le ma?|Ты принял лекарство?|Did you take your medicine?
+回|我六点回家。|Wǒ liù diǎn huí jiā.|Я вернусь домой в шесть.|I'll be home at six.
+再|请再说一下。|Qǐng zài shuō yíxià.|Повторите, пожалуйста.|Please say it again.
+喝|你喝什么？|Nǐ hē shénme?|Что будешь пить?|What will you drink?
+热|今天很热。|Jīntiān hěn rè.|Сегодня жарко.|It's hot today.
+水|我想喝水。|Wǒ xiǎng hē shuǐ.|Я хочу пить воду.|I want some water.
+可以|我可以看看吗？|Wǒ kěyǐ kànkan ma?|Можно посмотреть?|May I have a look?
+问题|我有一个问题。|Wǒ yǒu yí ge wèntí.|У меня есть вопрос.|I have a question.
+卖|这里卖水果。|Zhèli mài shuǐguǒ.|Здесь продают фрукты.|Fruit is sold here.
+打电话|我给妈妈打电话。|Wǒ gěi māma dǎ diànhuà.|Я звоню маме.|I'm calling Mom.
+一下|请等一下。|Qǐng děng yíxià.|Подождите минутку.|Please wait a moment.
+服务员|服务员，你好！|Fúwùyuán, nǐ hǎo!|Официант, здравствуйте!|Hello, waiter!
+女士|女士，请进。|Nǚshì, qǐng jìn.|Проходите, госпожа.|Please come in, madam.
+请|请坐！|Qǐng zuò!|Садитесь, пожалуйста!|Please sit down!
+给|请给我一本书。|Qǐng gěi wǒ yì běn shū.|Дайте мне, пожалуйста, книгу.|Please give me a book.
+杯|我要一杯水。|Wǒ yào yì bēi shuǐ.|Мне чашку воды.|I'd like a cup of water.
+早饭|你吃早饭了吗？|Nǐ chī zǎofàn le ma?|Ты завтракал?|Have you had breakfast?
+这个|这个多少钱？|Zhège duōshao qián?|Сколько это стоит?|How much is this?
+面包|我早上吃面包。|Wǒ zǎoshang chī miànbāo.|Утром я ем хлеб.|I eat bread in the morning.
+鸡蛋|我要两个鸡蛋。|Wǒ yào liǎng ge jīdàn.|Мне два яйца.|I want two eggs.
+先生|先生，您找谁？|Xiānsheng, nín zhǎo shéi?|Господин, кого вы ищете?|Sir, who are you looking for?
+一半|给你一半。|Gěi nǐ yíbàn.|Даю тебе половину.|Here's half for you.
+茶|请喝茶。|Qǐng hē chá.|Выпейте чаю.|Please have some tea.
+火车|我们坐火车去。|Wǒmen zuò huǒchē qù.|Мы поедем на поезде.|We'll go by train.
+中午|中午我们一起吃饭。|Zhōngwǔ wǒmen yìqǐ chīfàn.|В полдень поедим вместе.|Let's eat together at noon.
+开|火车八点开。|Huǒchē bā diǎn kāi.|Поезд отходит в восемь.|The train leaves at eight.
+有些|有些人喜欢茶。|Yǒuxiē rén xǐhuan chá.|Некоторые любят чай.|Some people like tea.
+有的|有的书很贵。|Yǒude shū hěn guì.|Некоторые книги дорогие.|Some books are expensive.
+写|你会写吗？|Nǐ huì xiě ma?|Ты умеешь это писать?|Can you write it?
+都|我们都是学生。|Wǒmen dōu shì xuésheng.|Мы все студенты.|We are all students.
+听见|你听见了吗？|Nǐ tīngjiàn le ma?|Ты услышал?|Did you hear?
+不要|不要看手机。|Búyào kàn shǒujī.|Не смотри в телефон.|Don't look at your phone.
+说话|他们在说话。|Tāmen zài shuōhuà.|Они разговаривают.|They are talking.
+听|我喜欢听歌。|Wǒ xǐhuan tīng gē.|Я люблю слушать песни.|I like listening to songs.
+哪些|你喜欢哪些菜？|Nǐ xǐhuan nǎxiē cài?|Какие блюда тебе нравятся?|Which dishes do you like?
+字|这个字怎么读？|Zhège zì zěnme dú?|Как читается этот иероглиф?|How do you read this character?
+汉语|汉语很有意思。|Hànyǔ hěn yǒu yìsi.|Китайский интересный.|Chinese is interesting.
+汉字|我每天写汉字。|Wǒ měitiān xiě Hànzì.|Я каждый день пишу иероглифы.|I write characters every day.
+明年|明年我去北京。|Míngnián wǒ qù Běijīng.|В следующем году я поеду в Пекин.|I'll go to Beijing next year.
+中学|这是一个中学。|Zhè shì yí ge zhōngxué.|Это средняя школа.|This is a middle school.
+小学|小学在前边。|Xiǎoxué zài qiánbian.|Начальная школа впереди.|The primary school is ahead.
+中学生|我姐姐是中学生。|Wǒ jiějie shì zhōngxuéshēng.|Моя сестра школьница.|My sister is a middle school student.
+小学生|他是小学生。|Tā shì xiǎoxuéshēng.|Он ученик начальной школы.|He is a primary school pupil.
+上学|弟弟八点上学。|Dìdi bā diǎn shàngxué.|Брат идёт в школу в восемь.|My brother goes to school at eight.
+他们|他们是我朋友。|Tāmen shì wǒ péngyou.|Они мои друзья.|They are my friends.
+她们|她们在唱歌。|Tāmen zài chànggē.|Они (девушки) поют.|The women are singing.
+它们|它们很小。|Tāmen hěn xiǎo.|Они (животные) маленькие.|They are small.
+晚|太晚了。|Tài wǎn le.|Слишком поздно.|It's too late.
+爱|我爱我的家。|Wǒ ài wǒ de jiā.|Я люблю свою семью.|I love my family.
+哪个|你要哪个？|Nǐ yào nǎge?|Какой тебе нужен?|Which one do you want?
+去年|去年我在西安。|Qùnián wǒ zài Xī'ān.|В прошлом году я был в Сиане.|I was in Xi'an last year.
+男朋友|她男朋友是医生。|Tā nánpéngyou shì yīshēng.|Её парень врач.|Her boyfriend is a doctor.
+年|我学了一年。|Wǒ xué le yì nián.|Я учился год.|I studied for a year.
+好玩儿|这个很好玩儿。|Zhège hěn hǎowánr.|Это очень интересно.|This is fun.
+西安|西安很大。|Xī'ān hěn dà.|Сиань большой.|Xi'an is big.
+北京|我想去北京。|Wǒ xiǎng qù Běijīng.|Я хочу в Пекин.|I want to go to Beijing.
+飞机|我们坐飞机吧。|Wǒmen zuò fēijī ba.|Давай полетим самолётом.|Let's take a plane.
+小时|我等了一个小时。|Wǒ děng le yí ge xiǎoshí.|Я ждал час.|I waited for an hour.
+家人|我的家人在中国。|Wǒ de jiārén zài Zhōngguó.|Моя семья в Китае.|My family is in China.
+时间|你有时间吗？|Nǐ yǒu shíjiān ma?|У тебя есть время?|Do you have time?
+机场|机场很远。|Jīchǎng hěn yuǎn.|Аэропорт далеко.|The airport is far.
+接|我去接你。|Wǒ qù jiē nǐ.|Я тебя встречу.|I'll pick you up.
+住|你住哪儿？|Nǐ zhù nǎr?|Где ты живёшь?|Where do you live?
+早|今天你很早。|Jīntiān nǐ hěn zǎo.|Ты сегодня рано.|You're early today.
+大兴机场|大兴机场很新。|Dàxīng Jīchǎng hěn xīn.|Аэропорт Дасин новый.|Daxing Airport is new.`.split("\n").forEach(s=>{const[h,...r]=s.split("|");X[h]=r});
+`你好|你好，老师！|Nǐ hǎo, lǎoshī!|Здравствуйте, учитель!|Hello, teacher!
+大家|大家好！|Dàjiā hǎo!|Всем привет!|Hello, everyone!
+好|你很好。|Nǐ hěn hǎo.|Ты хороший.|You are good.
+学生|我是学生。|Wǒ shì xuésheng.|Я студент.|I am a student.
+们|同学们好！|Tóngxuémen hǎo!|Здравствуйте, ребята!|Hello, class!
+老师|她是老师。|Tā shì lǎoshī.|Она учитель.|She is a teacher.
+您|您好！|Nín hǎo!|Здравствуйте!|Hello (polite)!
+你们|你们好！|Nǐmen hǎo!|Привет вам!|Hello, you all!
+谢谢|谢谢你！|Xièxie nǐ!|Спасибо тебе!|Thank you!
+不客气|不客气，再见！|Bú kèqi, zàijiàn!|Не за что, до свидания!|You're welcome, goodbye!
+同学|他是我同学。|Tā shì wǒ tóngxué.|Он мой одноклассник.|He is my classmate.
+再见|老师，再见！|Lǎoshī, zàijiàn!|До свидания, учитель!|Goodbye, teacher!
+请问|请问，您是老师吗？|Qǐngwèn, nín shì lǎoshī ma?|Скажите, вы учитель?|Excuse me, are you a teacher?
+你|你忙吗？|Nǐ máng ma?|Ты занят?|Are you busy?
+叫|我叫安娜。|Wǒ jiào Ānnà.|Меня зовут Анна.|My name is Anna.
+什么|这是什么？|Zhè shì shénme?|Что это?|What is this?
+名字|你的名字很好听。|Nǐ de míngzi hěn hǎotīng.|У тебя красивое имя.|Your name sounds nice.
+我|我很好。|Wǒ hěn hǎo.|У меня всё хорошо.|I'm fine.
+不|我不忙。|Wǒ bù máng.|Я не занят.|I'm not busy.
+是|他是中国人。|Tā shì Zhōngguó rén.|Он китаец.|He is Chinese.
+对不起|对不起，我很忙。|Duìbuqǐ, wǒ hěn máng.|Извините, я очень занят.|Sorry, I'm busy.
+没关系|没关系，再见。|Méi guānxi, zàijiàn.|Ничего страшного, пока.|That's all right, bye.
+没事|我没事。|Wǒ méishì.|Со мной всё в порядке.|I'm okay.
+很|今天我很忙。|Jīntiān wǒ hěn máng.|Сегодня я очень занят.|I'm very busy today.
+高兴|我很高兴。|Wǒ hěn gāoxìng.|Я очень рад.|I'm very happy.
+认识|我认识他。|Wǒ rènshi tā.|Я его знаю.|I know him.
+也|我也是学生。|Wǒ yě shì xuésheng.|Я тоже студент.|I'm a student too.
+人|他是好人。|Tā shì hǎo rén.|Он хороший человек.|He is a good person.
+的|这是我的书。|Zhè shì wǒ de shū.|Это моя книга.|This is my book.
+中国|我在中国。|Wǒ zài Zhōngguó.|Я в Китае.|I'm in China.
+法国|她是法国人。|Tā shì Fǎguó rén.|Она француженка.|She is French.
+中文|我学习中文。|Wǒ xuéxí Zhōngwén.|Я учу китайский.|I study Chinese.
+这|这是我老师。|Zhè shì wǒ lǎoshī.|Это мой учитель.|This is my teacher.
+谁|他是谁？|Tā shì shéi?|Кто он?|Who is he?
+女朋友|他女朋友很漂亮。|Tā nǚpéngyou hěn piàoliang.|Его девушка красивая.|His girlfriend is pretty.
+哪|你是哪国人？|Nǐ shì nǎ guó rén?|Из какой ты страны?|Which country are you from?
+国|你们国大吗？|Nǐmen guó dà ma?|Ваша страна большая?|Is your country big?
+她|她很高兴。|Tā hěn gāoxìng.|Она очень рада.|She is happy.
+泰国|我想去泰国。|Wǒ xiǎng qù Tàiguó.|Я хочу в Таиланд.|I want to go to Thailand.
+喂|喂，你好！|Wèi, nǐ hǎo!|Алло, здравствуйте!|Hello!
+姐姐|我姐姐是医生。|Wǒ jiějie shì yīshēng.|Моя сестра врач.|My sister is a doctor.
+工作|你工作忙吗？|Nǐ gōngzuò máng ma?|У тебя много работы?|Is your work busy?
+还|他还在学校。|Tā hái zài xuéxiào.|Он ещё в школе.|He is still at school.
+忙|爸爸很忙。|Bàba hěn máng.|Папа очень занят.|Dad is busy.
+吗|你好吗？|Nǐ hǎo ma?|Как дела?|How are you?
+对|对，我是学生。|Duì, wǒ shì xuésheng.|Да, я студент.|Yes, I'm a student.
+太|今天太热了。|Jīntiān tài rè le.|Сегодня слишком жарко.|It's too hot today.
+我们|我们是同学。|Wǒmen shì tóngxué.|Мы одноклассники.|We are classmates.
+想|我想妈妈。|Wǒ xiǎng māma.|Я скучаю по маме.|I miss Mom.
+有|我有一本书。|Wǒ yǒu yì běn shū.|У меня есть книга.|I have a book.
+多少|你有多少钱？|Nǐ yǒu duōshao qián?|Сколько у тебя денег?|How much money do you have?
+个|我有一个哥哥。|Wǒ yǒu yí ge gēge.|У меня есть старший брат.|I have an older brother.
+哥哥|我哥哥很高。|Wǒ gēge hěn gāo.|Мой брат высокий.|My brother is tall.
+呢|我很好，你呢？|Wǒ hěn hǎo, nǐ ne?|У меня всё хорошо, а у тебя?|I'm fine, and you?
+没有|我没有车。|Wǒ méiyǒu chē.|У меня нет машины.|I don't have a car.
+家|我家在北京。|Wǒ jiā zài Běijīng.|Мой дом в Пекине.|My home is in Beijing.
+几|你有几个孩子？|Nǐ yǒu jǐ ge háizi?|Сколько у тебя детей?|How many children do you have?
+口|我家有三口人。|Wǒ jiā yǒu sān kǒu rén.|В моей семье три человека.|There are three people in my family.
+爸爸|我爸爸是老师。|Wǒ bàba shì lǎoshī.|Мой папа учитель.|My dad is a teacher.
+妈妈|妈妈在家。|Māma zài jiā.|Мама дома.|Mom is at home.
+妹妹|我妹妹八岁。|Wǒ mèimei bā suì.|Моей сестрёнке восемь.|My little sister is eight.
+和|我和他是朋友。|Wǒ hé tā shì péngyou.|Мы с ним друзья.|He and I are friends.
+儿子|他儿子很小。|Tā érzi hěn xiǎo.|Его сын маленький.|His son is little.
+孩子|孩子们在学校。|Háizimen zài xuéxiào.|Дети в школе.|The children are at school.
+女儿|我女儿五岁。|Wǒ nǚ'ér wǔ suì.|Моей дочери пять.|My daughter is five.
+岁|你几岁？|Nǐ jǐ suì?|Сколько тебе лет?|How old are you?
+他|他不在家。|Tā bú zài jiā.|Его нет дома.|He isn't at home.
+今年|我今年二十岁。|Wǒ jīnnián èrshí suì.|Мне в этом году двадцать.|I'm twenty this year.
+多|你爸爸多大？|Nǐ bàba duō dà?|Сколько лет твоему папе?|How old is your dad?
+大|这个房间很大。|Zhège fángjiān hěn dà.|Эта комната большая.|This room is big.
+今天|今天我休息。|Jīntiān wǒ xiūxi.|Сегодня я отдыхаю.|I'm off today.
+号|今天几号？|Jīntiān jǐ hào?|Какое сегодня число?|What's the date today?
+月|现在是十二月。|Xiànzài shì shí'èr yuè.|Сейчас декабрь.|It's December now.
+日|今天是五月一日。|Jīntiān shì wǔ yuè yī rì.|Сегодня первое мая.|Today is May 1st.
+星期|今天星期几？|Jīntiān xīngqī jǐ?|Какой сегодня день недели?|What day is it today?
+星期天|星期天我不工作。|Xīngqītiān wǒ bù gōngzuò.|В воскресенье я не работаю.|I don't work on Sunday.
+休息|你休息一下吧。|Nǐ xiūxi yíxià ba.|Отдохни немного.|Take a rest.
+会|我会说中文。|Wǒ huì shuō Zhōngwén.|Я говорю по-китайски.|I can speak Chinese.
+做饭|爸爸会做饭。|Bàba huì zuòfàn.|Папа умеет готовить.|Dad can cook.
+做|你在做什么？|Nǐ zài zuò shénme?|Что ты делаешь?|What are you doing?
+面条儿|我喜欢吃面条儿。|Wǒ xǐhuan chī miàntiáor.|Я люблю лапшу.|I like noodles.
+饺子|妈妈做的饺子很好吃。|Māma zuò de jiǎozi hěn hǎochī.|Мамины пельмени вкусные.|Mom's jiaozi are tasty.
+一些|我买了一些水果。|Wǒ mǎile yìxiē shuǐguǒ.|Я купил немного фруктов.|I bought some fruit.
+菜|这个菜很好吃。|Zhège cài hěn hǎochī.|Это блюдо вкусное.|This dish is tasty.
+下班|你几点下班？|Nǐ jǐ diǎn xiàbān?|Когда ты заканчиваешь работу?|When do you get off work?
+新|这是我的新手机。|Zhè shì wǒ de xīn shǒujī.|Это мой новый телефон.|This is my new phone.
+电脑|我的电脑很好。|Wǒ de diànnǎo hěn hǎo.|У меня хороший компьютер.|My computer is good.
+真|你真好！|Nǐ zhēn hǎo!|Какой ты добрый!|You're so kind!
+好看|这件衣服很好看。|Zhè jiàn yīfu hěn hǎokàn.|Эта одежда красивая.|This piece looks nice.
+喜欢|我喜欢中国菜。|Wǒ xǐhuan Zhōngguó cài.|Мне нравится китайская еда.|I like Chinese food.
+它|它很可爱。|Tā hěn kě'ài.|Оно милое.|It is cute.
+手机|我的手机在哪儿？|Wǒ de shǒujī zài nǎr?|Где мой телефон?|Where is my phone?
+电话|你的电话号是多少？|Nǐ de diànhuà hào shì duōshao?|Какой у тебя номер?|What's your phone number?
+明天|明天见！|Míngtiān jiàn!|До завтра!|See you tomorrow!
+去|我去学校。|Wǒ qù xuéxiào.|Я иду в школу.|I'm going to school.
+哪儿|你在哪儿？|Nǐ zài nǎr?|Ты где?|Where are you?
+超市|超市很大。|Chāoshì hěn dà.|Супермаркет большой.|The supermarket is big.
+买|我想买水果。|Wǒ xiǎng mǎi shuǐguǒ.|Я хочу купить фрукты.|I want to buy fruit.
+东西|你买什么东西？|Nǐ mǎi shénme dōngxi?|Что ты покупаешь?|What are you buying?
+些|这些东西很便宜。|Zhèxiē dōngxi hěn piányi.|Эти вещи дешёвые.|These things are cheap.
+牛奶|我早上喝牛奶。|Wǒ zǎoshang hē niúnǎi.|Утром я пью молоко.|I drink milk in the morning.
+吃|你想吃什么？|Nǐ xiǎng chī shénme?|Что ты хочешь съесть?|What would you like to eat?
+晚饭|我们一起吃晚饭吧。|Wǒmen yìqǐ chī wǎnfàn ba.|Давай поужинаем вместе.|Let's have dinner together.
+那边|超市在那边。|Chāoshì zài nàbiān.|Супермаркет там.|The supermarket is over there.
+包子|我要两个包子。|Wǒ yào liǎng ge bāozi.|Мне два пирожка.|Two baozi, please.
+非常|我非常高兴。|Wǒ fēicháng gāoxìng.|Я очень рад.|I'm extremely happy.
+好吃|米饭很好吃。|Mǐfàn hěn hǎochī.|Рис вкусный.|The rice is tasty.
+米饭|我想吃米饭。|Wǒ xiǎng chī mǐfàn.|Я хочу риса.|I want some rice.
+怎么|这个字怎么写？|Zhège zì zěnme xiě?|Как пишется этот иероглиф?|How do you write this character?
+坐|请坐这儿。|Qǐng zuò zhèr.|Садитесь сюда.|Please sit here.
+出租车|我们坐出租车去。|Wǒmen zuò chūzūchē qù.|Поедем на такси.|Let's take a taxi.
+现在|现在很晚了。|Xiànzài hěn wǎn le.|Уже поздно.|It's late now.
+点|现在三点。|Xiànzài sān diǎn.|Сейчас три часа.|It's three o'clock.
+早上|早上好！|Zǎoshang hǎo!|Доброе утро!|Good morning!
+上午|我上午有课。|Wǒ shàngwǔ yǒu kè.|До полудня у меня занятия.|I have class in the morning.
+分|现在两点十分。|Xiànzài liǎng diǎn shí fēn.|Сейчас десять минут третьего.|It's ten past two.
+课|今天有中文课。|Jīntiān yǒu Zhōngwén kè.|Сегодня урок китайского.|There's a Chinese class today.
+下午|下午你忙吗？|Xiàwǔ nǐ máng ma?|Ты занят после обеда?|Are you busy this afternoon?
+见|我们八点见。|Wǒmen bā diǎn jiàn.|Увидимся в восемь.|See you at eight.
+吧|我们走吧。|Wǒmen zǒu ba.|Пойдём.|Let's go.
+电影院|电影院在前边。|Diànyǐngyuàn zài qiánbian.|Кинотеатр впереди.|The cinema is ahead.
+看|我在看书。|Wǒ zài kàn shū.|Я читаю книгу.|I'm reading a book.
+电影|这个电影很好看。|Zhège diànyǐng hěn hǎokàn.|Это хороший фильм.|This movie is good.
+事|你有什么事？|Nǐ yǒu shénme shì?|Что у тебя за дело?|What's the matter?
+上课|我们九点上课。|Wǒmen jiǔ diǎn shàngkè.|Занятия начинаются в девять.|Class starts at nine.
+半|现在六点半。|Xiànzài liù diǎn bàn.|Сейчас половина седьмого.|It's half past six.
+下课|你几点下课？|Nǐ jǐ diǎn xiàkè?|Во сколько у тебя кончаются уроки?|When does your class end?
+在|我在家。|Wǒ zài jiā.|Я дома.|I'm at home.
+里|书店里人很多。|Shūdiàn li rén hěn duō.|В книжном много людей.|The bookstore is crowded.
+晚上|晚上你做什么？|Wǎnshang nǐ zuò shénme?|Что ты делаешь вечером?|What are you doing tonight?
+医院|医院很近。|Yīyuàn hěn jìn.|Больница близко.|The hospital is near.
+上班|爸爸八点上班。|Bàba bā diǎn shàngbān.|Папа начинает работу в восемь.|Dad starts work at eight.
+店|这个店很小。|Zhège diàn hěn xiǎo.|Этот магазин маленький.|This shop is small.
+分钟|请等五分钟。|Qǐng děng wǔ fēnzhōng.|Подождите пять минут.|Please wait five minutes.
+后|下课后我回家。|Xiàkè hòu wǒ huí jiā.|После уроков я иду домой.|I go home after class.`.split("\n").forEach(s=>{const[h,...r]=s.split("|");X[h]=r});
+const ex=h=>X[h]?`<div style="margin-top:.4rem;font-size:.95rem"><span style="font-size:1.2rem">${X[h][0]}</span><br>${X[h][1]}<br>${X[h][2]}<br><span style="color:var(--mute)" lang="en">${X[h][3]}</span></div>`:"";
+const $=id=>document.getElementById(id);
+let known={},L=7,mode="card",i=0,open=false,queue=[],score=0;
+try{known=JSON.parse(localStorage.getItem("hsk1known"))||{};const s=localStorage.getItem("hsk1les");if(s!==null&&D[s])L=+s}catch(e){}
+const save=()=>{try{localStorage.setItem("hsk1known",JSON.stringify(known));localStorage.setItem("hsk1les",L)}catch(e){}};
+const mix=a=>a.map(v=>[Math.random(),v]).sort((a,b)=>a[0]-b[0]).map(v=>v[1]);
+function say(t){if(!window.speechSynthesis)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="zh-CN";u.rate=.8;speechSynthesis.speak(u)}
+const box=h=>`<div class="grid"><svg viewBox="0 0 10 10" preserveAspectRatio="none" stroke-width=".04" stroke-dasharray=".2 .15"><path d="M0 0L10 10M10 0L0 10M5 0V10M0 5H10"/></svg><span class="han" style="font-size:${Math.min(7,14/h.length)}rem">${h}</span></div>`;
+function start(){i=0;open=false;score=0;queue=mode=="card"?D[L].filter(w=>!known[w.h]):mix(D[L]);
+if(mode=="write")queue=Q[L].split(";").map(s=>{const[q,t,a]=s.split("|");return{q,t,a:a.split("/")}}).concat(mix(D[L]).slice(0,5).map(w=>({q:"",t:"Напишите иероглифами: "+w.r+" ("+w.p+")",a:[w.h]})));
+draw()}
+function draw(){
+document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m==mode));
+const v=$("view"),n=D[L].filter(w=>known[w.h]).length;
+if(mode=="list"){v.innerHTML="<ul>"+D[L].map((w,k)=>`<li><span class="han">${w.h}</span><span>${w.p}<br>${w.r}${ex(w.h)}</span><button data-s="${k}" aria-label="Слушать ${w.p}">🔊</button></li>`).join("")+"</ul>";v.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>say(D[L][b.dataset.s].h));return}
+if(mode=="stroke"){const cs=[...new Set(D[L].map(w=>w.h).join(""))];if(!cs.includes(ch))ch=cs[0];
+const w=D[L].find(x=>x.h.includes(ch)),css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+v.innerHTML=`<div class="row" id="chips">${cs.map(c=>`<button style="flex:0 0 3rem;font-size:1.4rem" aria-pressed="${c==ch}">${c}</button>`).join("")}</div>${box(ch)}<p class="info">${ch} в слове ${w.h} (${w.p}): ${w.r}</p><p class="mute" id="msg">Обведите иероглиф пальцем</p><div class="row"><button id="anim">Показать порядок</button><button id="self">С проверкой</button><button id="clear">Стереть</button></div>`;
+const g=v.querySelector(".grid"),han=g.querySelector(".han"),size=g.clientWidth-4;han.style.opacity=.18;han.style.fontSize=size*.8+"px";g.style.touchAction="none";
+g.insertAdjacentHTML("beforeend",`<div id="hw" style="position:absolute;inset:0"></div><canvas width="${size}" height="${size}" style="position:absolute;inset:0;width:100%;height:100%;touch-action:none"></canvas>`);
+const cv=g.querySelector("canvas"),c=cv.getContext("2d");let down=false,hw;
+const pos=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*size/r.width,(e.clientY-r.top)*size/r.height]};
+cv.onpointerdown=e=>{down=true;cv.setPointerCapture(e.pointerId);c.beginPath();c.moveTo(...pos(e))};
+cv.onpointermove=e=>{if(!down)return;c.lineWidth=9;c.lineCap=c.lineJoin="round";c.strokeStyle=css("--red");c.lineTo(...pos(e));c.stroke()};
+cv.onpointerup=cv.onpointercancel=()=>down=false;
+$("clear").onclick=()=>draw();
+const writer=async()=>{if(hw)return hw;const r=await fetch(`https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/${encodeURIComponent(ch)}.json`);if(!r.ok)throw 0;const d=await r.json();if(!g.isConnected)throw 0;
+hw=HanziWriter.create(g.querySelector("#hw"),ch,{width:size,height:size,padding:12,strokeColor:css("--ink"),outlineColor:css("--line"),drawingColor:css("--red"),drawingWidth:24,charDataLoader:()=>d});return hw};
+const run=async f=>{try{const h=await writer();han.style.display=cv.style.display="none";f(h)}catch(e){const m=g.isConnected&&$("msg");if(m)m.textContent="Порядок черт здесь не загрузился. Он работает на вашем сайте с интернетом, а пока обведите иероглиф пальцем."}};
+$("anim").onclick=()=>run(h=>{h.cancelQuiz();h.animateCharacter();$("msg").textContent="Смотрите порядок черт"});
+$("self").onclick=()=>run(h=>{$("msg").textContent="Пишите по одной черте";h.quiz({showHintAfterMisses:2,onCorrectStroke:d=>$("msg").textContent=`Верно, осталось черт: ${d.strokesRemaining}`,onMistake:()=>$("msg").textContent="Попробуйте эту черту ещё раз",onComplete:d=>$("msg").textContent=`Готово! Ошибок: ${d.totalMistakes}`})});
+v.querySelectorAll("#chips button").forEach(b=>b.onclick=()=>{ch=b.textContent;draw()});return}
+if(mode=="talk"){const t=E[L];v.innerHTML=t?"<ul>"+t.map((x,k)=>`<li><span style="flex:1"><span style="font-size:1.3rem">${x[0]}</span><br>${x[1]}<br>${x[2]}</span><button data-t="${k}" aria-label="Слушать реплику">🔊</button></li>`).join("")+"</ul>":'<p class="mute">Для этого урока диалогов пока нет. Они есть в уроках 8 и 9.</p>';v.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>say(t[b.dataset.t][0].slice(3)));return}
+if(!queue.length||(mode!="card"&&i>=queue.length)){v.innerHTML=`<p class="info"><b>${mode!="card"?`Правильно: ${score} из ${queue.length}`:"Все слова урока выучены"}</b></p><div class="row"><button id="again">${mode=="test"?"Пройти ещё раз":"Повторить урок заново"}</button></div>`;
+$("again").onclick=()=>{if(mode=="card"){D[L].forEach(w=>delete known[w.h]);save()}start()};return}
+const w=queue[i%queue.length];
+if(mode=="write"){v.innerHTML=`${w.q?`<p style="font-size:1.5rem;text-align:center">${w.q}</p>`:""}<p>${w.t}</p><form id="f"><input id="a" lang="zh-CN" autocomplete="off" aria-label="Ваш ответ" style="width:100%;font:inherit;font-size:1.3rem;padding:.6rem;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:.5rem"><div class="row"><button>Проверить</button></div></form><div class="info" id="res"></div><p class="mute">${i+1} из ${queue.length}. Пишите иероглифами через китайскую клавиатуру (пиньинь).</p>`;
+let done=false;$("f").onsubmit=e=>{e.preventDefault();const val=norm($("a").value);if(done||!val)return;done=true;const ok=w.a.some(a=>norm(a)==val);if(ok)score++;$("res").innerHTML=`<b style="color:var(--${ok?"ok":"red"})">${ok?"Верно":"Образец: "+w.a[0]}</b>${ok?"":"<p>Если ваша фраза другая, пришлите её мне в чат на проверку.</p>"}<button id="next">Дальше</button>`;$("next").onclick=()=>{i++;draw()}};return}
+if(mode=="card"){v.innerHTML=box(w.h)+`<div class="info">${open?`<b>${w.p}</b>${w.r}${ex(w.h)}`:'<span class="mute">Вспомните чтение и перевод</span>'}</div><div class="row"><button id="show">Показать ответ</button><button id="snd">🔊 Слушать</button></div><div class="row"><button id="no">Ещё учу</button><button id="yes">Знаю</button></div><p class="mute">Выучено ${n} из ${D[L].length}</p>`;
+$("show").onclick=()=>{open=true;draw()};$("snd").onclick=()=>say(w.h);
+$("no").onclick=()=>{i=(i%queue.length+1)%queue.length;open=false;draw()};
+$("yes").onclick=()=>{known[w.h]=1;save();i%=queue.length;queue.splice(i,1);open=false;draw()};return}
+const opts=mix([w,...mix(D[L].filter(x=>x.r!=w.r)).slice(0,3)]);
+v.innerHTML=box(w.h)+`<div class="opts">${opts.map(o=>`<button>${o.r}</button>`).join("")}</div><div class="info" id="res"></div><p class="mute">${i+1} из ${queue.length}</p>`;
+const btns=v.querySelectorAll(".opts button");
+btns.forEach((b,k)=>b.onclick=()=>{btns.forEach((c,j)=>{c.disabled=true;if(opts[j]==w)c.className="y"});if(opts[k]==w)score++;else{b.className="n";delete known[w.h];save()}
+$("res").innerHTML=`<b>${w.p}</b><button id="next">Дальше</button>`;say(w.h);$("next").onclick=()=>{i++;draw()}})}
+$("les").innerHTML=D.map((d,k)=>`<option value="${k}">Урок ${k+1} (${d.length} слов)</option>`).join("");
+$("les").value=L;
+$("les").onchange=e=>{L=+e.target.value;save();start()};
+document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{mode=b.dataset.m;start()});
+start();
+</script></body></html>
